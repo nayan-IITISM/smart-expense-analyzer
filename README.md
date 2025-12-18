@@ -19,6 +19,17 @@ visualization, and basic forecasting.
 - Interactive dashboard built using Streamlit
 
 ---
+## Dashboard Preview
+
+### Item-wise Expense Analysis
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### Time-based Expense Comparison
+![Time Analysis](screenshots/time_analysis.png)
+
+### Budget Feedback & Forecast
+![Budget Forecast](screenshots/budget_forecast.png)
+
 
 ## Project Structure
 smart-expense-analyzer/
