@@ -55,7 +55,7 @@ smart-expense-analyzer/
 ```bash
 git clone https://github.com/nayan-IITISM/smart-expense-analyzer.git
 cd smart-expense-analyzer
-Step 2: Install Dependencies
+### Step 2: Install Dependencies
 pip install -r requirements.txt
 
 Step 3: Run the Dashboard
@@ -78,7 +78,7 @@ Category and item-level tracking
 This helps simulate real-world spending behavior.
 Author
 
-Nayan Choudhary
+Nayan Kumar Choudhary
 B.Tech (Computer Science & Mining Engineering)
 IIT (ISM) Dhanbad
 
